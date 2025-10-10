@@ -1,5 +1,3 @@
-# project/tests/test3.py
-
 import unittest
 from code.my_calculations import Calculations
 
